@@ -13,6 +13,9 @@ import { studentRecordRoutes } from "./students.js";
 import { staffRoutes } from "./staff.js";
 import { teachingRoutes } from "./teaching.js";
 import { resultsRoutes } from "./results.js";
+import { registryRoutes } from "./registry.js";
+import { enrolmentRoutes } from "./enrolment.js";
+import { feeRoutes } from "./fees.js";
 
 /**
  * Where each group of addresses lives. This file mounts and nothing else —
@@ -25,6 +28,9 @@ import { resultsRoutes } from "./results.js";
  *   /api/staff             admin: staff records and admin grants
  *   /api/teaching          lecturer: my subjects, marks, registers
  *   /api/results           admin: reviewing and publishing marks
+ *   /api/registry          admin: years, subjects, curriculum, classes
+ *   /api/enrolments        admin: putting students into classes
+ *   /api/fees              admin: schedules, receipts, arrears
  *   /api/account-requests  admin: approving who gets in
  *   /api/catalogue         public: campuses, departments, programmes
  *   /api/booking           public: booking a call
@@ -44,6 +50,9 @@ router.use("/students", studentRecordRoutes);
 router.use("/staff", staffRoutes);
 router.use("/teaching", teachingRoutes);
 router.use("/results", resultsRoutes);
+router.use("/registry", registryRoutes);
+router.use("/enrolments", enrolmentRoutes);
+router.use("/fees", feeRoutes);
 router.use("/account-requests", accountRequestRoutes);
 router.use("/catalogue", catalogueRoutes);
 router.use("/booking", bookingRoutes);
